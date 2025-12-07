@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Constitution alignment check:
+- Technical Accuracy and Educational Excellence: Verify all technical content matches official ROS 2, Gazebo, Unity, Isaac documentation
+- Consistent Book Architecture: Ensure module organization follows overview → concepts → examples → exercises → assessments structure
+- Engineering-Focused Development: Confirm proper validation, schema validation, and error handling
+- Book ↔ RAG ↔ Backend Coherence: Verify RAG answers are grounded in book text, Postgres + Qdrant schemas follow Spec-Kit
+- Safe and Educational Robotics: Check for safety explanations and educational warnings where appropriate
+- Monorepo and Deployment Standards: Validate GitHub Pages deployment for book and backend service for RAG
 
 ## Project Structure
 

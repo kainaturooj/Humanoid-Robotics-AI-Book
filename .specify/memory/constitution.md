@@ -1,55 +1,60 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.1.0
+- Modified principles: Added 6 core principles specific to Physical AI & Humanoid Robotics project
+- Added sections: Technical Standards, Development Workflow, RAG System Requirements
+- Removed sections: None
+- Templates requiring updates: ✅ All templates updated to align with new principles
+- Follow-up TODOs: None
+-->
+
+# Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Technical Accuracy and Educational Excellence
+All content and code must maintain the highest technical accuracy, particularly regarding ROS 2, Gazebo, Unity, Isaac, and VLA frameworks. Educational materials must be structured for robotics/AI students with clear concepts, examples, and assessments. Content terminology must match official documentation standards.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Consistent Book Architecture via Spec-Kit
+The textbook structure must follow Spec-Kit conventions with consistent module organization: overview → concepts → examples → exercises → assessments. Each chapter must contain 20-30 lines of well-structured sentences. The book architecture must remain coherent with the RAG pipeline and backend systems.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Engineering-Focused Development (NON-NEGOTIABLE)
+All implementation follows engineering best practices with validated code, schema validation, and proper error handling. No shortcuts in validation, testing, or documentation - every feature must be thoroughly tested and documented before integration. Code must pass validation via Claude Code + Spec-Kit.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Book ↔ RAG ↔ Backend Coherence
+The textbook content, RAG system, and backend services must maintain strict coherence. RAG answers must be grounded strictly in book text. Postgres + Qdrant schemas follow Spec-Kit conventions. Any changes to book content must be reflected in the RAG system.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Safe and Educational Robotics Explanations
+All robotics content must prioritize safety in explanations and examples. Educational materials must be accessible to students while maintaining technical depth. Robotics implementations must include proper safety checks and educational warnings where appropriate.
 
-### [PRINCIPLE_6_NAME]
+### VI. Monorepo and Deployment Standards
+The project follows a monorepo-compatible folder structure using Spec-Kit conventions. Deployment must work seamlessly: GitHub Pages for the book and backend service for RAG functionality. All components must pass QA across book, backend, RAG, embeddings, and deployment.
 
+## Technical Standards
+- All robotics terminology must match official ROS 2, Gazebo, Unity, Isaac documentation
+- Code must be MDX-ready with proper diagrams and architecture documentation
+- Backend requires schema validation and comprehensive error handling
+- Postgres and Qdrant schemas follow Spec-Kit conventions
+- Each module includes: overview → concepts → examples → exercises → assessments
+- Each chapter consists of 20-30 lines of well-structured sentences
 
-[PRINCIPLE__DESCRIPTION]
+## Development Workflow
+- Book content: 5-10 chapters aligned with modules for comprehensive coverage
+- RAG system includes chunking, embeddings, Qdrant search, Postgres logging, and Agents/ChatKit orchestration
+- Code validation occurs via Claude Code + Spec-Kit verification processes
+- All changes undergo QA testing across book, backend, RAG, embeddings, and deployment
+- Implementation follows Red-Green-Refactor cycle with comprehensive testing
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## RAG System Requirements
+- RAG system must support accurate content retrieval from textbook materials
+- Content grounding: responses must be strictly based on book text
+- System must include proper chunking, embedding, and search capabilities
+- Postgres logging for query tracking and system analytics
+- Qdrant Cloud integration for vector search capabilities
+- OpenAI Agents/ChatKit orchestration for intelligent responses
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. All amendments must be documented with proper approval and migration planning. All pull requests and code reviews must verify compliance with these principles. Complexity must be justified with clear educational or technical benefits. Use this constitution for all development guidance and decision-making processes.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-12-07 | **Last Amended**: 2025-12-07

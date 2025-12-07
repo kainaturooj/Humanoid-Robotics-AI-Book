@@ -209,7 +209,18 @@ Task: "Create [Entity2] model in src/models/[entity2].py"
 
 ---
 
-## Implementation Strategy
+## Quality Gates & Constitution Compliance
+
+### Core Principles Alignment
+Each task must verify alignment with project constitution principles:
+- Technical Accuracy: All robotics content matches official ROS 2, Gazebo, Unity, Isaac documentation
+- Educational Excellence: Content structured for robotics/AI students with clear concepts and assessments
+- Engineering Focus: Proper validation, schema validation, and error handling implemented
+- Book-RAG-Backend Coherence: RAG responses grounded in book text with proper schema consistency
+- Safety First: All robotics implementations include safety checks and educational warnings
+- Deployment Standards: GitHub Pages for book, backend service for RAG functionality
+
+### Implementation Strategy
 
 ### MVP First (User Story 1 Only)
 
